@@ -1,0 +1,4 @@
+[
+  { "id": "c1", "title": "Asosiy kanal", "handle": "@kanal1", "url": "https://t.me/kanal1", "chat": "@kanal1" },
+  { "id": "c2", "title": "Yangiliklar", "handle": "@kanal2", "url": "https://t.me/kanal2", "chat": "@kanal2" }
+]
